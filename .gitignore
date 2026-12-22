@@ -3,3 +3,6 @@ dist
 dev-dist
 *.local
 .env*
+
+# 事業計画など、公開リポジトリに載せない資料
+business/
